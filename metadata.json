@@ -1,0 +1,6 @@
+{
+  "name": "Gramin",
+  "description": "Premium Gram Panchayat Governance Platform",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
